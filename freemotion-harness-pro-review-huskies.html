@@ -346,22 +346,30 @@ a:not(.sc-topbar *):not(.sc-footer *):not(header *):not(footer *):not([class*="b
 @media(max-width:700px){header[class^="sc-"] [class*="inner"],header[class^="sc-"]{flex-wrap:wrap;height:auto}header[class^="sc-"] nav,header[class^="sc-"] [class*="nav"]{display:flex;flex-wrap:wrap;gap:6px 14px}header[class^="sc-"] [class*="inner"]{padding-top:8px;padding-bottom:8px}main,article,aside,[class*="wrap"]>*,[class*="layout"]>*,[class*="content"],[class*="column"]{min-width:0!important;max-width:100%}table{display:block!important;width:auto!important;max-width:100%!important;overflow-x:auto}img,iframe,video{max-width:100%;height:auto}h1,h2,h3,p,li{overflow-wrap:anywhere}[class*="wrap"],[class*="layout"],[class*="rich"],[class*="content"]{grid-template-columns:minmax(0,1fr)!important}article *,[class*="content"] *,[class*="rich"] *{box-sizing:border-box!important;max-width:100%!important;min-width:0!important}table{overflow-x:auto!important}}
 </style>
 <style id="sc-font">body{font-family:'Gill Sans', 'Optima', sans-serif}body h1,body h2,body h3{font-family:'Gill Sans', 'Optima', sans-serif}</style>
+<link rel="preload" href="/assets/hfn/fraunces-var.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/assets/hfn/inter-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/hfn/husky-field-notes.css"><script defer src="/assets/hfn/husky-field-notes.js"></script>
 </head>
-<body>
-<header class="sc-topbar">
-  <div class="sc-topbar-inner">
-    <a class="sc-topbar-brand" href="/">Siberian Husky Guide</a>
-    <nav>
-      <ul class="sc-topbar-nav">
-        <li><a href="/">Home</a></li>
-        <li><a href="/blog.html">Blog</a></li>
-        <li><a href="/care.html">Care</a></li>
-        <li><a href="/about.html">About</a></li>
-        <li><a href="/contact.html">Contact</a></li>
-        <li><a href="/sitemap.html">Sitemap</a></li>
-      </ul>
-    </nav>
-  </div>
+<body data-shw-site="siberian-husky-world" data-shw-template="field-notes-green" data-shw-template-version="1.0.0" data-shw-page="page">
+<a class="shw-skip" href="#content">Skip to content</a>
+<header class="shw-topbar">
+<div class="shw-topbar-inner">
+<a class="shw-brand" href="/"><b>Siberian</b><small>Husky World</small></a>
+<nav class="shw-nav" aria-label="Main">
+<a href="/blog.html" aria-current="page">All guides</a>
+<a href="/blog.html#mushing">Mushing &amp; gear</a>
+<a href="/blog.html#behavior">Behaviour</a>
+<a href="/blog.html#care">Everyday care</a>
+<a class="shw-cta" data-shw-cta="nav" href="/husky-mushing-glossary.html">Musher's glossary</a>
+</nav>
+<details class="shw-mnav"><summary>Menu</summary><nav class="shw-mnav-panel" aria-label="Mobile">
+<a data-shw-cta="nav_mobile" href="/husky-mushing-glossary.html">Musher's glossary</a>
+<a href="/blog.html">All guides</a>
+<a href="/blog.html#mushing">Mushing &amp; gear</a>
+<a href="/blog.html#behavior">Behaviour</a>
+<a href="/blog.html#care">Everyday care</a>
+<p class="shw-minor"><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="/editorial-policy.html">Editorial policy</a><a href="/sitemap.html">Sitemap</a></p>
+</nav></details>
+</div>
 </header>
 
 
@@ -557,16 +565,15 @@ form.addEventListener('reset',function(){setTimeout(function(){out.replaceChildr
 </script>
 
 
-<footer class="sc-footer">
-  <div class="sc-footer-nav">
-    <a href="/">Home</a>
-    <a href="/blog.html">Blog</a>
-    <a href="/about.html">About</a>
-    <a href="/contact.html">Contact</a>
-    <a href="/privacy.html">Privacy</a>
-    <a href="/sitemap.html">Sitemap</a>
-  </div>
-  <p>&copy; 2026 siberian-husky-world.github.io &mdash; Siberian Husky Guide. All rights reserved.</p>
+<footer class="shw-footer">
+<div class="shw-footer-inner">
+<div><a class="shw-brand" href="/"><b>Siberian</b><small>Husky World</small></a>
+<p>Practical Husky care, behaviour and mushing guides. Released with AI assistance, checked by a person before publishing. Not a vet clinic.</p>
+<p class="shw-footer-note">No email lists. No affiliate links.</p></div>
+<div><b>Guides</b><div class="shw-footer-nav"><a href="/blog.html">All guides</a><a href="/blog.html#mushing">Mushing &amp; gear</a><a href="/blog.html#behavior">Behaviour</a><a href="/blog.html#care">Everyday care</a></div></div>
+<div><b>Site</b><div class="shw-footer-nav"><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="/editorial-policy.html">Editorial policy</a><a href="/privacy.html">Privacy</a></div></div>
+</div>
+<div class="shw-footer-bot"><span>&copy; 2026 Siberian Husky World. No email lists.</span><span>Set in Fraunces &amp; Inter &middot; Field Notes v1</span></div>
 </footer>
 </body>
 </html>
